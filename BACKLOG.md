@@ -11,8 +11,6 @@ and move them to Done.
 
 ## Pending
 
-- [ ] [manual:2026-12-23] **Upload build artifacts from CI.** Attach the built packages to CI runs when the
-  packaged files changed (the `install` rules in `ci.yml`), with a short `retention-days`.
 - [ ] [manual:2026-11-15] **Investigate running the Stratum proxy in K3s (kind `service`).** Read-only first. The
   security gain is pinning the pod's outbound traffic to the one mining pool (an FQDN allow-list; today nothing limits
   where the proxy may connect). Open questions: miners connect to the host's LAN address on 3333 and 4334, so the
@@ -39,6 +37,7 @@ and move them to Done.
 
 ## Done
 
+- [x] [manual:2026-12-23] **Upload build artifacts from CI.** The `build` job keeps the wheel and sdist for 14 days.
 - [x] [manual:2026-12-23] **Run CI jobs only when relevant files change.** Jobs are skipped when a change cannot affect them (rules in `ci.yml`).
 - [x] [manual:2026-04-09] Seed the repository baseline, asyncio proxy, and
   solo.ckpool.org status client.
