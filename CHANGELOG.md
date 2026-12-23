@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Changed
+- CI: jobs are skipped when a change cannot affect them (rules in `ci.yml`).
+
 ## 0.1.1
 
 - Fixed the proxy disconnecting every miner every two minutes: the idle
