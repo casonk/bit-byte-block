@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added `docs/k3s-investigation.md`: what running the proxy in K3s would gain and cost.
 - CI uploads the wheel and sdist (kept 14 days) when the packaged files change.
 
 ### Changed
